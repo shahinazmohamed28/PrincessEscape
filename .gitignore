@@ -1,0 +1,4 @@
+princess
+*.o
+.DS_Store
+__MACOSX/
